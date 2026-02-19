@@ -5,7 +5,13 @@ on:
   push:
     branches:
       - ci-workflow   # Must match your branch name
-
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+      
 jobs:
   test:
     runs-on: ubuntu-latest
