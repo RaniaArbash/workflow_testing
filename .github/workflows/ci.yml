@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - ci-workflow   # Must match your branch name
+on:
   push:
     branches:
       - main
